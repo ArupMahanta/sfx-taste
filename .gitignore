@@ -1,0 +1,18 @@
+# Never commit sounds, videos or anything learned from real projects
+*.wav
+*.mp3
+*.aif
+*.aiff
+*.m4a
+*.ogg
+*.flac
+*.mp4
+*.mov
+*.prproj
+taste.json
+library.json
+rules.json
+measured.json
+sfx-work/
+__pycache__/
+.DS_Store
